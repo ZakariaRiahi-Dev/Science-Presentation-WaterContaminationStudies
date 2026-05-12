@@ -3,355 +3,515 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Water Crisis — Cape Town</title>
+
+<title>Cape Town Water Crisis</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./style.css">
+
+<link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-<!-- custom cursor -->
-<div class="cursor" id="cursor"></div>
-
-<!-- fact popup overlay -->
-<div class="fact-overlay" id="factOverlay" onclick="closeFact()"></div>
-<div class="fact-popup" id="factPopup">
-  <div class="fact-popup-title" id="factTitle">💧 Water Fact</div>
-  <div class="fact-popup-text" id="factText"></div>
-  <button class="fact-close" onclick="closeFact()">Close</button>
-</div>
-
-<!-- NAV -->
+<!-- NAV BAR -->
+<!-- NAVIGATION BAR -->
 <nav>
   <div class="nav-logo">
-    <svg viewBox="0 0 40 40" fill="none">
-      <ellipse cx="20" cy="25" rx="11" ry="11" fill="rgba(0,212,255,0.2)" stroke="#00d4ff" stroke-width="1.5"/>
-      <path d="M20 8 C20 8, 32 22, 32 28 C32 35, 26 40, 20 40 C14 40, 8 35, 8 28 C8 22, 20 8, 20 8Z" fill="rgba(0,212,255,0.35)" stroke="#00d4ff" stroke-width="1"/>
-      <path d="M20 16 C20 16, 27 24, 27 28 C27 32, 23.8 35, 20 35" stroke="#00d4ff" stroke-width="1" fill="none" stroke-linecap="round"/>
-    </svg>
-    Aqua Cape Town
+    Cape Town Water Crisis
   </div>
+
   <div class="nav-links" id="navLinks">
     <a href="#home">Home</a>
+    <a href="#summary">Summary</a>
     <a href="#causes">Causes</a>
     <a href="#effects">Effects</a>
     <a href="#solutions">Solutions</a>
+    <a href="#impact">Impact</a>
     <a href="#prevention">Prevention</a>
     <a href="#conclusion">Conclusion</a>
+    <a href="#quizSection">Quiz</a>
+    <a href="#citations">Citations</a>
   </div>
-  <div class="hamburger" id="hamburger" onclick="toggleNav()">
-    <span></span><span></span><span></span>
+
+  <div class="hamburger" onclick="toggleNav()">
+    <span></span>
+    <span></span>
+    <span></span>
   </div>
 </nav>
 
 <!-- HERO -->
 <section id="home">
   <div class="hero-bg"></div>
-  <div class="drops-container" id="dropsContainer"></div>
-  <div class="wave-bg">
-    <svg viewBox="0 0 1440 300" preserveAspectRatio="none">
-      <path d="M0,180 C360,280 720,80 1080,180 C1260,230 1350,140 1440,180 L1440,300 L0,300Z" fill="rgba(10,61,98,0.4)"/>
-      <path d="M0,220 C300,150 600,260 900,200 C1100,160 1300,240 1440,200 L1440,300 L0,300Z" fill="rgba(6,34,64,0.6)"/>
-    </svg>
-  </div>
 
   <div class="hero-content">
-    <div class="hero-eyebrow">Grade 8 Environmental Studies · Cape Town, South Africa</div>
-    <h1 class="hero-title">Water <span>Contamination</span><br>in Cape Town</h1>
+    <div class="hero-eyebrow">Grade 8 Science Project</div>
+
+    <h1 class="hero-title">
+      Water <span>Contamination</span><br>in Cape Town
+    </h1>
+
+    <h2 class="hero-subtitle">
+      By. Hibah, Zakaria and Naba
+    </h2>
+
     <p class="hero-sub">
-      Cape Town is one of the most beautiful cities in the world — but it's also facing a serious water crisis. Let's explore why the water is at risk, who is affected, and what we can do to help.
+      Cape Town experienced a severe water crisis between 2015 and 2018 due to drought, rising demand, and limited dam supplies. The city nearly reached “Day Zero,” where water taps would have been shut off. Although it was avoided, the crisis revealed serious problems in water management and the importance of sustainability.
     </p>
-    <div class="hero-stats">
-      <div class="stat-pill">
-        <strong>4.6M</strong>
-        <span>People affected</span>
-      </div>
-      <div class="stat-pill">
-        <strong>50L</strong>
-        <span>Daily limit per person</span>
-      </div>
-      <div class="stat-pill">
-        <strong>2018</strong>
-        <span>"Day Zero" near-miss</span>
-      </div>
-      <div class="stat-pill">
-        <strong>30%</strong>
-        <span>Water lost to leaks</span>
-      </div>
-    </div>
   </div>
 </section>
 
-<!-- wave divider -->
-<div class="wave-divider">
-  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" style="height:60px;background:#062240;">
-    <path d="M0,40 C200,80 400,0 600,40 C800,80 1000,0 1200,40 C1320,60 1380,30 1440,40 L1440,80 L0,80Z" fill="#082f52"/>
-  </svg>
+<!-- SUMMARY -->
+<section id="summary">
+<div class="section-inner">
+
+  <div class="section-label">Section 01</div>
+  <h2 class="section-title">Summary of the Case</h2>
+
+  <div class="glass-card">
+    <p class="card-text">
+      Cape Town nearly ran out of water between 2015 and 2018 because of severe drought, growing water demand, and heavy reliance on dams. The city came very close to “Day Zero,” which was the point when water taps would be shut off for most residents. The crisis was avoided through strict water restrictions, public cooperation, and emergency solutions such as groundwater extraction and desalination plants. The event showed the importance of climate resilience, sustainability, and better water management planning.
+    </p>
+  </div>
+
 </div>
+</section>
 
 <!-- CAUSES -->
 <section id="causes">
-  <div class="section-inner">
-    <div class="reveal">
-      <div class="section-label">Section 01</div>
-      <h2 class="section-title">Why Is the Water Contaminated?</h2>
-      <p class="section-intro">Cape Town's water problems didn't happen overnight. There are several big reasons why the city is running low on clean water, and most of them are connected to each other.</p>
-    </div>
+<div class="section-inner">
 
-    <div class="grid-3">
-      <div class="glass-card reveal">
-        <div class="card-icon">🌵</div>
-        <div class="card-title">Severe Drought</div>
-        <p class="card-text">From 2015 to 2018, Cape Town experienced its worst drought in over 100 years. Rainfall was way below average, and the dams that supply the city shrank to dangerously low levels — sometimes below 20% capacity. Climate change is making droughts like this more common and more intense.</p>
-        <div style="margin-top:1rem"><span class="tag">Climate Change</span><span class="tag">Low Rainfall</span></div>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">🏭</div>
-        <div class="card-title">Industrial Pollution</div>
-        <p class="card-text">Factories and farms near Cape Town sometimes dump chemicals, pesticides, and waste into rivers and streams. These pollutants flow into dams and groundwater, making the water unsafe to drink without serious treatment. Even tiny amounts of certain chemicals can be harmful to humans.</p>
-        <div style="margin-top:1rem"><span class="tag">Chemicals</span><span class="tag">Run-off</span></div>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">🔧</div>
-        <div class="card-title">Old Infrastructure</div>
-        <p class="card-text">Many of Cape Town's water pipes are old — some are over 100 years old! Cracked and broken pipes allow dirty groundwater to seep in, contaminating the clean water inside. They also cause huge leaks — the city loses about 30% of its treated water before it even reaches your tap.</p>
-        <div style="margin-top:1rem"><span class="tag">Old Pipes</span><span class="tag">Leaks</span></div>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">🏘️</div>
-        <div class="card-title">Informal Settlements</div>
-        <p class="card-text">In many townships and informal areas around Cape Town, there is no proper sewage system. This means waste sometimes flows into rivers and water sources. Communities like Khayelitsha and Gugulethu face the biggest challenges — and often the least support.</p>
-        <div style="margin-top:1rem"><span class="tag">Inequality</span><span class="tag">Sanitation</span></div>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">🌊</div>
-        <div class="card-title">Saltwater Intrusion</div>
-        <p class="card-text">When underground freshwater supplies run low from overuse, seawater from the ocean can creep in and mix with groundwater. This makes the water salty and undrinkable — and it's very hard to reverse. This is already happening in some coastal areas near Cape Town.</p>
-        <div style="margin-top:1rem"><span class="tag">Groundwater</span><span class="tag">Coastal</span></div>
-      </div>
-      <div class="glass-card reveal" style="display:flex;flex-direction:column;gap:1rem;">
-        <div class="card-title" style="color:var(--accent)">💡 Did You Know?</div>
-        <p class="card-text">Cape Town came within just <strong style="color:#fff">90 days</strong> of completely running out of water in 2018 — a moment known as "Day Zero." It would have been the first major city in modern history to do so.</p>
-        <button class="fact-trigger" onclick="showFact('The "Day Zero" Scare','In early 2018, Cape Town announced that their dams were so low they might run out of water entirely. The city planned to set up 200 collection points where residents would line up with ID cards to collect 25 litres each per day — like a post-apocalyptic movie, but real. Thankfully, through massive water-saving efforts by residents and some rain, Day Zero was avoided. But the city is still at risk today.')">💧 Open Water Fact</button>
-      </div>
-    </div>
+  <div class="section-label">Section 02</div>
+  <h2 class="section-title">How the Crisis Occurred</h2>
+
+  <div class="glass-card">
+    <p class="card-text">
+      The Cape Town water crisis was mainly caused by several years of severe drought and low rainfall. At the same time, the city’s growing population increased water demand, placing even more pressure on the dams that supplied most of the water. The problem was mainly a shortage of water rather than contamination, but low dam levels increased risks such as algae growth and concentrated pollutants. Emergency water sources like groundwater also needed careful treatment to avoid contamination.
+    </p>
   </div>
-</section>
 
-<div class="wave-divider">
-  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" style="height:60px;background:#082f52;">
-    <path d="M0,20 C360,80 720,0 1080,50 C1260,70 1350,20 1440,40 L1440,80 L0,80Z" fill="#031d3a"/>
-  </svg>
 </div>
+</section>
 
 <!-- EFFECTS -->
 <section id="effects">
-  <div class="section-inner">
-    <div class="reveal">
-      <div class="section-label">Section 02</div>
-      <h2 class="section-title">How Does It Affect People?</h2>
-      <p class="section-intro">Water contamination doesn't just affect what comes out of your tap. It touches health, money, animals, nature — and the most vulnerable communities are hit the hardest.</p>
-    </div>
+<div class="section-inner">
 
-    <div class="highlight-row">
-      <div class="glass-card reveal" style="flex:1.4">
-        <div class="card-title" style="font-size:1.3rem;margin-bottom:1.2rem">Health Impacts</div>
-        <div class="timeline">
-          <div class="timeline-item glass-card" style="border-radius:12px;padding:1rem">
-            <div style="font-weight:600;color:#fff;margin-bottom:0.3rem">Waterborne Diseases</div>
-            <p class="card-text">Drinking dirty water can cause cholera, typhoid, E.coli infections and diarrhoea. Children and elderly people are most at risk. Every year, thousands of people in South Africa get sick from contaminated water.</p>
-          </div>
-          <div class="timeline-item glass-card" style="border-radius:12px;padding:1rem">
-            <div style="font-weight:600;color:#fff;margin-bottom:0.3rem">Heavy Metal Poisoning</div>
-            <p class="card-text">Industrial chemicals like lead and arsenic can leach into old pipes. Lead poisoning can cause permanent brain damage in young children, even in tiny amounts.</p>
-          </div>
-          <div class="timeline-item glass-card" style="border-radius:12px;padding:1rem">
-            <div style="font-weight:600;color:#fff;margin-bottom:0.3rem">Skin & Eye Problems</div>
-            <p class="card-text">Bathing in contaminated water can cause rashes, infections, and eye irritation. People who can't afford bottled water have no choice but to use it.</p>
-          </div>
-        </div>
-      </div>
+  <div class="section-label">Section 03</div>
+  <h2 class="section-title">What Was the Impact?</h2>
 
-      <div style="display:flex;flex-direction:column;gap:1.5rem;flex:1">
-        <div class="glass-card reveal">
-          <div class="card-icon">🐟</div>
-          <div class="card-title">Environmental Damage</div>
-          <p class="card-text">Fish, frogs, and birds that depend on rivers are dying. Pollution and low water levels destroy ecosystems, especially in the Berg and Eerste rivers near Cape Town.</p>
-        </div>
-        <div class="glass-card reveal">
-          <div class="card-icon">💸</div>
-          <div class="card-title">Economic Cost</div>
-          <p class="card-text">The water crisis hurt Cape Town's tourism and farming industries. Farmers lost crops, hotels spent millions on water recycling systems, and the government had to spend billions on emergency water solutions.</p>
-        </div>
-        <div class="counter-box reveal">
-          <span class="counter-num" id="counterNum">0</span>
-          <div class="counter-label">litres wasted per household per day</div>
-          <input type="range" min="50" max="400" value="150" id="usageSlider" style="width:100%;margin:1rem 0"
-            oninput=",updateCounter(this.value))">
-          <div class="counter-sub">Drag to compare your usage vs Cape Town's 50L daily limit</div>
-        </div>
-      </div>
-    </div>
+  <div class="glass-card">
+    <p class="card-text">
+      The crisis had major effects on health, the economy, and everyday life. Limited access to clean water increased the risk of illnesses and diseases such as hepatitis A and cholera, especially for people using untreated water. Many residents relied on expensive bottled water or water tankers. Old infrastructure and leaking systems also raised concerns about contamination and showed weaknesses in water management and maintenance systems.
+    </p>
   </div>
-</section>
 
-<div class="wave-divider">
-  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" style="height:60px;background:#031d3a;">
-    <path d="M0,60 C240,10 480,70 720,30 C960,0 1200,60 1440,30 L1440,80 L0,80Z" fill="#062240"/>
-  </svg>
 </div>
+</section>
 
 <!-- SOLUTIONS -->
 <section id="solutions">
-  <div class="section-inner">
-    <div class="reveal">
-      <div class="section-label">Section 03</div>
-      <h2 class="section-title">What Can We Do About It?</h2>
-      <p class="section-intro">The good news is that people, scientists, and governments are working on solutions. Some of these are already happening — and they're actually working!</p>
-    </div>
+<div class="section-inner">
 
-    <div class="grid-2">
-      <div class="glass-card reveal">
-        <div class="card-icon">🌊</div>
-        <div class="card-title">Desalination Plants</div>
-        <p class="card-text">Desalination takes salt out of seawater to make it drinkable. Cape Town built several emergency desalination plants during the 2018 crisis. While expensive and energy-intensive, newer solar-powered designs are making this technology greener and more affordable. Israel gets 70% of its water this way!</p>
-        <div style="margin-top:1rem"><span class="tag">Technology</span><span class="tag">Seawater</span></div>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">♻️</div>
-        <div class="card-title">Water Recycling</div>
-        <p class="card-text">Treated wastewater can be cleaned to such a high standard that it's safe to drink. Singapore uses this system — they call it "NEWater." Cape Town is now exploring this to create a circular water system where water is used, cleaned, and used again.</p>
-        <div style="margin-top:1rem"><span class="tag">Circular Economy</span><span class="tag">Reuse</span></div>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">🏛️</div>
-        <div class="card-title">Government Action</div>
-        <p class="card-text">The City of Cape Town introduced strict water restrictions during Day Zero — limiting each person to 50 litres per day. They also invested in repairing pipes, upgrading water treatment plants, and launching public education campaigns. The Western Cape government created a Water Resilience Plan to prepare for future droughts.</p>
-        <div style="margin-top:1rem"><span class="tag">Policy</span><span class="tag">Restrictions</span></div>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">🌧️</div>
-        <div class="card-title">Rainwater Harvesting</div>
-        <p class="card-text">Collecting rainwater from rooftops in tanks is one of the simplest and cheapest solutions. Many Cape Town homes and schools now have rainwater tanks. If everyone used them, the pressure on the main water system would drop significantly.</p>
-        <div style="margin-top:1rem"><span class="tag">DIY</span><span class="tag">Community</span></div>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">🌱</div>
-        <div class="card-title">Invasive Plant Removal</div>
-        <p class="card-text">Alien invasive plants like pine and eucalyptus trees drink massive amounts of water from rivers and streams. By removing these plants and replanting indigenous fynbos, the Western Cape can add millions of litres of water back into its rivers — a surprisingly effective and low-cost solution.</p>
-        <div style="margin-top:1rem"><span class="tag">Fynbos</span><span class="tag">Nature</span></div>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">📡</div>
-        <div class="card-title">Smart Leak Detection</div>
-        <p class="card-text">New smart sensor technology can detect pipe leaks before they become big breaks. Cape Town is slowly rolling out smart water meters that alert engineers to unusual water flow — potentially saving hundreds of millions of litres every year.</p>
-        <div style="margin-top:1rem"><span class="tag">IoT</span><span class="tag">Smart City</span></div>
-      </div>
-    </div>
+  <div class="section-label">Section 04</div>
+  <h2 class="section-title">How Was It Fixed?</h2>
+
+  <div class="glass-card">
+    <p class="card-text">
+      Cape Town responded by introducing strict water restrictions that limited how much water residents could use each day. Activities such as washing cars, filling pools, and using hosepipes were banned. The city also introduced emergency solutions such as groundwater extraction and desalination plants to increase water supply. Nature-based solutions were used as well, including removing invasive plants and restoring catchment areas to help improve water security.
+    </p>
   </div>
+
+</div>
 </section>
 
-<div class="wave-divider">
-  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" style="height:60px;background:#062240;">
-    <path d="M0,30 C300,80 600,10 900,50 C1100,75 1280,20 1440,40 L1440,80 L0,80Z" fill="#093352"/>
-  </svg>
-</div>
+<!-- LASTING IMPACT -->
+<section id="impact">
+<div class="section-inner">
 
-<!-- PREVENTION + QUIZ -->
+  <div class="section-label">Section 05</div>
+  <h2 class="section-title">Lasting Impact</h2>
+
+  <div class="glass-card">
+    <p class="card-text">
+      The water crisis permanently changed how Cape Town manages water. Even after the crisis ended, many water restrictions and conservation habits remained. Residents became more aware of the importance of saving water and protecting natural resources. The city improved water infrastructure, planning systems, and emergency preparedness to help prevent future shortages. Water is now treated as a valuable and limited resource.
+    </p>
+  </div>
+
+</div>
+</section>
+
+<!-- PREVENTION -->
 <section id="prevention">
-  <div class="section-inner">
-    <div class="reveal">
-      <div class="section-label">Section 04</div>
-      <h2 class="section-title">Prevention & Respect for Water</h2>
-      <p class="section-intro">Prevention is better than cure — especially when it comes to water. Indigenous cultures have always known that water is sacred and must be protected. Modern science is now catching up with this wisdom.</p>
-    </div>
+<div class="section-inner">
 
-    <div class="grid-2" style="margin-bottom:4rem">
-      <div class="glass-card reveal">
-        <div class="card-icon">🌍</div>
-        <div class="card-title">Indigenous Knowledge & Ubuntu</div>
-        <p class="card-text">The Khoikhoi and San peoples of the Western Cape lived sustainably for thousands of years. They never used more water than nature could replenish. The Ubuntu philosophy — "I am because we are" — teaches that our well-being is connected to the health of our environment. Water wasn't just a resource; it was a living part of the world that deserved respect. Many environmental scientists today are working with indigenous elders to understand ancient water management methods.</p>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:1.2rem">
-        <div class="glass-card reveal">
-          <div class="card-title">🚿 What YOU Can Do</div>
-          <ul style="list-style:none;display:flex;flex-direction:column;gap:0.6rem;margin-top:0.8rem">
-            <li class="card-text">⏱️ Take showers under 2 minutes</li>
-            <li class="card-text">🚰 Fix dripping taps (1 drip/sec = 30L/day wasted)</li>
-            <li class="card-text">🌿 Water gardens in the evening, not midday</li>
-            <li class="card-text">🍽️ Use dishwater on plants instead of pouring it away</li>
-            <li class="card-text">🧴 Use eco-friendly soaps to reduce chemical run-off</li>
-            <li class="card-text">📣 Talk to your family and community about saving water</li>
-          </ul>
-        </div>
-        <div class="glass-card reveal" style="text-align:center">
-          <div style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;margin-bottom:0.8rem">Test Your Water IQ!</div>
-          <button class="fact-trigger" onclick="startQuizSection()">🧠 Take the Quiz</button>
-        </div>
-      </div>
-    </div>
+  <div class="section-label">Section 06</div>
+  <h2 class="section-title">How to Prevent It</h2>
 
-    <!-- QUIZ -->
-    <div class="quiz-wrapper reveal" id="quizSection">
-      <div id="quizArea"></div>
-    </div>
+  <div class="glass-card">
+    <p class="card-text">
+      Preventing future water crises requires sustainability, technology, and environmental awareness. People can reduce water waste by fixing leaks, reusing water, and collecting rainwater. Scientists and engineers can monitor water systems, test water quality, and improve infrastructure to prevent contamination and shortages. Indigenous knowledge is also important because Indigenous communities teach respect for nature and sustainable resource management. Combining science and traditional knowledge can help protect water for future generations.
+    </p>
   </div>
-</section>
 
-<div class="wave-divider">
-  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" style="height:60px;background:#093352;">
-    <path d="M0,50 C180,10 360,70 540,30 C720,0 900,60 1080,30 C1260,10 1360,55 1440,40 L1440,80 L0,80Z" fill="#031629"/>
-  </svg>
 </div>
+</section>
 
 <!-- CONCLUSION -->
 <section id="conclusion">
-  <div class="section-inner">
-    <div class="reveal">
-      <div class="section-label">Section 05 · Conclusion</div>
-      <h2 class="section-title">Why This Matters to the World</h2>
-    </div>
+<div class="section-inner">
 
-    <div class="big-quote reveal">
-      Cape Town is not alone. <em>Over 2 billion people</em> around the world don't have access to safe drinking water — and that number is growing every single year.
-    </div>
+  <div class="section-label">Final Section</div>
+  <h2 class="section-title">Conclusion</h2>
 
-    <div class="grid-3" style="margin-bottom:3rem">
-      <div class="glass-card reveal">
-        <div class="card-icon">🌐</div>
-        <div class="card-title">A Global Warning</div>
-        <p class="card-text">What happened in Cape Town is a warning to cities all over the world — from Chennai in India to Mexico City to Los Angeles. Climate change, overpopulation, and pollution are putting water supplies everywhere at risk. Cape Town's story shows both what can go wrong, and what communities can do when they work together.</p>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">🤝</div>
-        <div class="card-title">Inequality Matters</div>
-        <p class="card-text">The water crisis always hits the poorest communities hardest. Rich households could buy bottled water or install filtration systems — poor communities couldn't. Solving the water crisis means solving inequality too. Clean water is a human right, not a luxury.</p>
-      </div>
-      <div class="glass-card reveal">
-        <div class="card-icon">🔬</div>
-        <div class="card-title">You Can Help</div>
-        <p class="card-text">You don't have to be a scientist or a politician to make a difference. Every litre you save, every tap you fix, every person you educate about water — it all adds up. Cape Town proved that when millions of ordinary people change their habits, it can literally save a city.</p>
-      </div>
-    </div>
-
-    <div style="text-align:center" class="reveal">
-      <div class="glass-card" style="max-width:600px;margin:0 auto;padding:2.5rem">
-        <div style="font-family:'Playfair Display',serif;font-size:1.6rem;color:#fff;margin-bottom:1rem">💧 Every Drop Counts</div>
-        <p class="card-text" style="font-size:1rem;margin-bottom:1.5rem">
-          Water is life. It connects every person, every animal, every plant on Earth. Cape Town's water crisis is a story of challenge — but also of hope, resilience, and what humans can achieve when they respect our planet's most precious resource.
-        </p>
-        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
-          <button class="fact-trigger" onclick="showFact('Water & the SDGs','The United Nations Sustainable Development Goal #6 is to ensure access to clean water and sanitation for all people by 2030. Cape Town\'s story is a case study used in international climate conferences. South Africa, despite its challenges, has become a leader in teaching water-saving techniques to other countries.')">🌍 UN Water Goals</button>
-          <button class="fact-trigger" onclick="showFact('How Cape Town Saved Itself','During the water crisis, Cape Tonians reduced their water use by over 50%! The average household went from 200L/day to under 90L/day. Farmers switched to drought-resistant crops. Schools installed water tanks. It was a community effort that the entire world watched in amazement.')">🏆 Cape Town's Success</button>
-        </div>
-      </div>
-    </div>
+  <div class="glass-card">
+    <p class="card-text">
+      The Cape Town water crisis shows how dangerous drought, climate change, and population growth can be for a city’s water supply. Although Cape Town avoided complete water shutdown, it came very close to disaster. The crisis demonstrated the importance of planning ahead, conserving water, and investing in sustainable solutions. It also proved that protecting water resources requires cooperation between governments, scientists, and communities around the world.
+    </p>
   </div>
+
+</div>
+</section>
+<!-- QUIZ SECTION -->
+<section id="quizSection">
+
+<div class="section-inner">
+
+    <div class="section-label">
+        Bonus Section
+    </div>
+
+    <h2 class="section-title">
+        Quick Water Quiz
+    </h2>
+
+    <p class="section-intro">
+        Test your knowledge about the Cape Town water crisis and see how much you learned from this project.
+    </p>
+
+    <div class="quiz-wrapper">
+
+        <div id="quizArea">
+
+            <div class="quiz-progress" id="quizProgress">
+                Question 1 of 5
+            </div>
+
+            <div class="quiz-q" id="quizQuestion">
+                Loading question...
+            </div>
+
+            <div class="quiz-opts" id="quizOptions">
+            </div>
+
+            <div class="quiz-result" id="quizResult">
+            </div>
+
+            <button class="quiz-next" id="nextBtn" onclick="nextQuestion()">
+                Next Question →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
 </section>
 
+<div style="text-align:center; margin: 3rem 0;" id="citations">
+    <a href="citations.html" class="citations-btn">
+        View Citations →
+    </a>
+</div>
+
+<!-- FOOTER -->
 <footer>
-  <div style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--aqua);margin-bottom:0.5rem">💧 Aqua Cape Town</div>
-  <div>A Grade 8 Environmental Studies Project · Cape Town Water Crisis</div>
-  <div style="margin-top:0.5rem;font-size:0.75rem;opacity:0.6">Sources: City of Cape Town, CSIR, WWF South Africa, UN Water Reports · Made with 💙 for our blue planet</div>
+Cape Town Water Crisis · Grade 8 Science Presentation
 </footer>
+
+<script>
+
+//////////////////////////////
+// ── RIPPLE EFFECT ──
+//////////////////////////////
+
+document.addEventListener('click', e => {
+
+    const r = document.createElement('div');
+    r.className = 'ripple';
+
+    const size = 120;
+
+    r.style.left = (e.clientX - size / 2) + 'px';
+    r.style.top = (e.clientY - size / 2) + 'px';
+    r.style.width = size + 'px';
+    r.style.height = size + 'px';
+
+    document.body.appendChild(r);
+
+    setTimeout(() => r.remove(), 800);
+});
+
+
+//////////////////////////////
+// ── DROPS ANIMATION ──
+//////////////////////////////
+
+const dc = document.getElementById('dropsContainer');
+
+function makeDrop() {
+    if (!dc) return;
+
+    const d = document.createElement('div');
+    d.className = 'drop';
+
+    const x = Math.random() * 100;
+    const dur = 2.5 + Math.random() * 4;
+    const delay = Math.random() * 2;
+    const size = 3 + Math.random() * 4;
+
+    d.style.left = x + '%';
+    d.style.width = size + 'px';
+    d.style.height = size * 3 + 'px';
+    d.style.animationDuration = dur + 's';
+    d.style.animationDelay = delay + 's';
+
+    dc.appendChild(d);
+
+    setTimeout(() => d.remove(), (dur + delay) * 1000);
+}
+
+setInterval(makeDrop, 300);
+
+for (let i = 0; i < 15; i++) makeDrop();
+
+
+//////////////////////////////
+// ── NAVBAR TOGGLE ──
+//////////////////////////////
+
+function toggleNav() {
+    document.getElementById('navLinks').classList.toggle('open');
+}
+
+document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => {
+        document.getElementById('navLinks').classList.remove('open');
+    });
+});
+
+
+//////////////////////////////
+// ── SCROLL REVEAL ──
+//////////////////////////////
+
+const obs = new IntersectionObserver(entries => {
+
+    entries.forEach(e => {
+        if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            obs.unobserve(e.target);
+        }
+    });
+
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+
+//////////////////////////////
+// ── FACT POPUP ──
+//////////////////////////////
+
+function showFact(title, text) {
+    document.getElementById('factTitle').textContent = '💧 ' + title;
+    document.getElementById('factText').textContent = text;
+
+    document.getElementById('factPopup').classList.add('active');
+    document.getElementById('factOverlay').classList.add('active');
+}
+
+function closeFact() {
+    document.getElementById('factPopup').classList.remove('active');
+    document.getElementById('factOverlay').classList.remove('active');
+}
+
+
+//////////////////////////////
+// ── QUIZ SYSTEM ──
+//////////////////////////////
+
+const questions = [
+    {
+        question: "What was “Day Zero” in Cape Town?",
+        options: [
+            "A festival",
+            "The day taps would shut off due to water shortage",
+            "A rainstorm event",
+            "A government holiday"
+        ],
+        answer: 1,
+        explanation: "Day Zero was when water would be shut off due to extreme shortage."
+    },
+    {
+        question: "What caused the Cape Town water crisis?",
+        options: [
+            "Volcanic eruption",
+            "Severe drought + high demand",
+            "Earthquake damage",
+            "Ocean flooding"
+        ],
+        answer: 1,
+        explanation: "Long drought years and rising population demand caused the crisis."
+    },
+    {
+        question: "What is desalination?",
+        options: [
+            "Cleaning plastic",
+            "Removing salt from seawater",
+            "Freezing water",
+            "Boiling rivers"
+        ],
+        answer: 1,
+        explanation: "Desalination removes salt so seawater can become drinking water."
+    },
+    {
+        question: "What was banned during the crisis?",
+        options: [
+            "Showering forever",
+            "Wasting water like filling pools and hosepipes",
+            "Drinking water",
+            "Cooking food"
+        ],
+        answer: 1,
+        explanation: "Water wasting activities like pools and hosepipes were banned."
+    },
+    {
+        question: "What helps prevent future water crises?",
+        options: [
+            "Water conservation",
+            "Using more water",
+            "Ignoring leaks",
+            "Cutting forests"
+        ],
+        answer: 0,
+        explanation: "Saving water and using it wisely helps prevent future crises."
+    }
+];
+
+let currentQuestion = 0;
+let score = 0;
+
+function loadQuestion() {
+
+    const q = questions[currentQuestion];
+
+    document.getElementById("quizProgress").innerText =
+        `Question ${currentQuestion + 1} of ${questions.length}`;
+
+    document.getElementById("quizQuestion").innerText =
+        q.question;
+
+    document.getElementById("quizResult").innerText = "";
+
+    document.getElementById("nextBtn").style.display = "none";
+
+    const container = document.getElementById("quizOptions");
+    container.innerHTML = "";
+
+    q.options.forEach((opt, i) => {
+
+        const btn = document.createElement("button");
+        btn.className = "quiz-btn";
+        btn.innerText = opt;
+
+        btn.onclick = () => checkAnswer(i);
+
+        container.appendChild(btn);
+    });
+}
+
+function checkAnswer(selected) {
+
+    const q = questions[currentQuestion];
+    const buttons = document.querySelectorAll('.quiz-btn');
+
+    buttons.forEach(b => b.disabled = true);
+
+    const result = document.getElementById("quizResult");
+
+    if (selected === q.answer) {
+
+        buttons[selected].classList.add("correct");
+        result.innerText = " " + q.explanation;
+        result.style.color = "#7affc4";
+
+        score++;
+
+    } else {
+
+        buttons[selected].classList.add("wrong");
+        buttons[q.answer].classList.add("correct");
+
+        result.innerText = " " + q.explanation;
+        result.style.color = "#ff9999";
+    }
+
+    document.getElementById("nextBtn").style.display = "inline-block";
+}
+
+function nextQuestion() {
+
+    currentQuestion++;
+
+    if (currentQuestion < questions.length) {
+        loadQuestion();
+    } else {
+        showResults();
+    }
+}
+
+function showResults() {
+
+    document.getElementById("quizArea").innerHTML = `
+        <div class="quiz-score">${score} / ${questions.length}</div>
+
+        <div class="quiz-q">
+            ${
+                score === questions.length
+                ? " Perfect! You’re a water expert!"
+                : score >= 3
+                ? " Great job!"
+                : " Keep learning about water conservation!"
+            }
+        </div>
+
+        <button class="quiz-next" style="display:inline-block" onclick="restartQuiz()">
+            Play Again ↺
+        </button>
+    `;
+}
+
+function restartQuiz() {
+
+    currentQuestion = 0;
+    score = 0;
+
+    document.getElementById("quizArea").innerHTML = `
+        <div class="quiz-progress" id="quizProgress"></div>
+        <div class="quiz-q" id="quizQuestion"></div>
+        <div class="quiz-opts" id="quizOptions"></div>
+        <div class="quiz-result" id="quizResult"></div>
+        <button class="quiz-next" id="nextBtn" onclick="nextQuestion()">Next Question →</button>
+    `;
+
+    loadQuestion();
+}
+
+// INIT QUIZ
+loadQuestion();
+</script>
+
 </body>
 </html>
